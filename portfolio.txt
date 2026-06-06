@@ -1,0 +1,5 @@
+Portfolio Summary
+AAPL: 5
+TSLA: 3
+
+Total Investment Value = $1650
